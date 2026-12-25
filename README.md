@@ -1,2 +1,2 @@
 # YusufAtti.github.io
-SoundLimitations - Official website and privacy policy
+Soletith — Official application website and privacy information. Developed by Veltrion Works.
